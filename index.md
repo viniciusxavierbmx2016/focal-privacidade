@@ -1,70 +1,89 @@
 # Política de Privacidade do Focal
 
-Última atualização: 10 de outubro de 2026
+Última atualização: 4 de novembro de 2026
 
 Esta política explica quais dados o Focal usa, para quê, e o que você pode fazer. O responsável pelo Focal é Vinicius Ribeiro. Contato: viniciusxavierbmx2016@gmail.com.
 
 ## 1. Suas fotos ficam no seu iPhone
 
-O Focal não tem contas, login nem servidor próprio. Fotos, edições e filtros são processados e guardados só no seu iPhone. Nada disso é enviado para nós nem para ninguém.
+O Focal não tem contas nem login. Fotos, edições e filtros são processados e guardados só no seu iPhone. Nada disso é enviado para nós nem para ninguém.
 
 A câmera é usada para tirar fotos. A biblioteca de Fotos é usada só quando você pede, para importar ou salvar uma foto.
 
 Se o backup do seu iPhone estiver ligado (iCloud ou computador), os dados do Focal entram nele, como os de qualquer app. Esse backup é da sua conta Apple, e nós não temos acesso a ele.
 
-## 2. O que sai do iPhone: medição de anúncios (a partir da versão 1.3)
+## 2. O que sai do iPhone pelo kit da Meta (a partir da versão 1.3)
 
 Usamos o kit de medição da Meta (Facebook SDK) para saber quais anúncios trouxeram pessoas até o Focal. Ele envia para a Meta:
 
 - quando o app é instalado e aberto;
-- quando um teste grátis começa e quando acontece o primeiro pagamento de uma assinatura: valor, moeda, produto, plano (mensal, anual ou anual parcelado) e tipo de oferta. Renovações não são enviadas;
+- quando um teste grátis começa e quando acontece o primeiro pagamento de uma assinatura: valor, moeda, produto, plano (mensal, anual ou anual parcelado) e tipo de oferta. Desde a versão 1.6.1, o primeiro pagamento das assinaturas começadas no app a partir dessa versão vai pelo servidor do Focal (seção 3), e não pelo kit; as de antes e as feitas fora do app seguem pelo kit. O kit não envia renovações;
 - informações técnicas do aparelho (por exemplo modelo, versão do iOS, idioma e fuso horário), relatórios de falha do próprio kit, o endereço IP e um identificador anônimo criado pelo próprio kit da Meta;
 - o identificador de publicidade da Apple (IDFA), só se você tocar em "Permitir" no aviso de rastreamento.
 
 Nunca enviamos fotos, edições, nome, e-mail, contatos ou localização precisa.
 
-## 3. Para que usamos
+## 3. O servidor do Focal: medição das assinaturas
+
+O Focal tem um servidor próprio, só para saber quais anúncios levam a assinaturas. A Apple avisa esse servidor dos eventos de todas as assinaturas do Focal. Desde a versão 1.6.1, o app também manda a ele um cadastro logo depois da compra (ou na próxima abertura, se faltar rede). Com os dois, o servidor envia à Meta o primeiro pagamento e as renovações das assinaturas começadas no app a partir dessa versão. Das outras assinaturas, o servidor guarda só o número de cada aviso da Apple e a hora em que chegou, por 40 dias, sem nada que as ligue a você.
+
+O servidor guarda:
+
+- o número da transação da Apple, o plano, o valor, a moeda, o tipo de oferta, se é uma compra de teste, as datas e, se houver, o registro de reembolso;
+- uma etiqueta aleatória criada a cada compra, sem nome nem e-mail, que liga o aviso da Apple ao cadastro;
+- o identificador anônimo do kit da Meta e a sua resposta ao pedido de rastreamento;
+- o IDFA, só se você tocou em "Permitir", e por no máximo duas horas;
+- informações técnicas do aparelho (por exemplo modelo, versão do iOS, idioma e fuso horário). As completas, só com o "Permitir" e por no máximo duas horas; depois disso, ou sem o "Permitir", só a versão do app e a do iOS.
+
+A cada cobrança, o servidor manda à Meta: se é o primeiro pagamento ou uma renovação, o valor, a moeda, o plano, o tipo de oferta, a data, se é uma compra de teste da Apple, o número da transação (para a mesma cobrança não contar duas vezes), o identificador anônimo do kit e as informações do aparelho. O IDFA, a permissão de rastreamento e as informações completas do aparelho vão só com um pagamento feito na hora da compra. O fim do teste grátis e as renovações vão sem eles, como se o rastreamento não tivesse sido permitido, porque você pode mudar essa escolha nos Ajustes depois. A etiqueta da compra e o endereço IP não vão à Meta.
+
+O identificador anônimo e o IDFA ficam guardados cifrados. O servidor não recebe fotos, edições, nome, e-mail, contatos nem localização precisa. Como qualquer site, ele recebe o endereço IP de cada acesso e o usa só para limitar o número de acessos por minuto: o IP não fica guardado no banco e não vai à Meta.
+
+## 4. Para que usamos
 
 Para saber quais anúncios funcionam e melhorar os nossos anúncios. Não vendemos seus dados e não mostramos anúncios dentro do Focal.
 
-## 4. Rastreamento: a escolha é sua
+## 5. Rastreamento: a escolha é sua
 
-Depois que você salva uma foto, o iPhone pode perguntar se você permite o rastreamento.
+Ao abrir o Focal pela primeira vez, o iPhone pode perguntar se você permite o rastreamento.
 
-- Se você tocar em "Permitir", o IDFA vai junto com os eventos acima, e a Meta pode ligar esses dados a dados de outros apps e sites para medir anúncios.
+- Se você tocar em "Permitir", o IDFA vai junto com os eventos do kit e com o primeiro pagamento mandado na hora da compra, e a Meta pode ligar esses dados a dados de outros apps e sites para medir anúncios.
 - Se você recusar, o IDFA não é enviado. Os eventos continuam indo sem ele, e a Meta recebe a informação de que você não permitiu o rastreamento.
 
-Você pode mudar isso a qualquer momento em Ajustes do iPhone → Privacidade e Segurança → Rastreamento.
+Você pode mudar isso a qualquer momento em Ajustes do iPhone → Privacidade e Segurança → Rastreamento. O servidor do Focal só usa o IDFA e as informações completas do aparelho na hora da compra, então desligar o rastreamento vale também para as cobranças seguintes.
 
-## 5. Com quem compartilhamos
+## 6. Com quem compartilhamos
 
-- Meta Platforms, pelo kit de medição. O uso que a Meta faz dos dados segue a política dela: https://www.facebook.com/privacy/policy
+- Meta Platforms, pelo kit de medição e pelo servidor do Focal. O uso que a Meta faz dos dados segue a política dela: https://www.facebook.com/privacy/policy
 - Apple: assinaturas são feitas pela App Store. Os dados de pagamento ficam com a Apple, e nós não vemos seu cartão.
+- Cloudflare, que hospeda o servidor do Focal e guarda os dados dele em nosso nome.
 
-Não compartilhamos com mais ninguém. Os dados enviados à Meta podem ser tratados fora do Brasil, conforme as garantias da própria Meta.
+Não compartilhamos com mais ninguém. Os dados do servidor ficam guardados fora do Brasil, na Cloudflare, e os enviados à Meta também podem ser tratados fora do Brasil, conforme os termos de proteção de dados de cada uma.
 
-## 6. Por quanto tempo
+## 7. Por quanto tempo
 
 No iPhone, os dados ficam até você apagar a foto ou o app. Fotos apagadas vão para a lixeira do Focal e somem de vez depois de 30 dias. Apagar o app apaga tudo o que está nele.
 
 Na Meta, os dados ficam pelo prazo definido pela Meta. Apagar o app não apaga o que a Meta já recebeu.
 
-## 7. Base legal (LGPD)
+No servidor do Focal, cada dado fica por 13 meses depois do último uso (o último envio à Meta, ou o cadastro, se nenhuma cobrança vier), e depois é apagado sozinho; o IDFA e as informações completas do aparelho, por no máximo duas horas. Apagar o app não apaga o que o servidor já recebeu. Para pedir que apaguemos antes, escreva para o e-mail do topo com o número do pedido (Order ID) que aparece no recibo da Apple.
+
+## 8. Base legal (LGPD)
 
 - Rastreamento com o IDFA: o seu consentimento (o "Permitir").
-- Medição sem o IDFA: o nosso legítimo interesse em medir os nossos anúncios, com o mínimo de dados.
+- Medição sem o IDFA, no app e no servidor: o nosso legítimo interesse em medir os nossos anúncios, com o mínimo de dados.
 - Assinaturas: a execução do contrato.
 
-## 8. Seus direitos
+## 9. Seus direitos
 
-Pela LGPD, você pode pedir confirmação, acesso, correção, eliminação e informação sobre compartilhamento, além de revogar o consentimento. Escreva para o e-mail acima.
+Pela LGPD, você pode pedir confirmação, acesso, correção, eliminação, informação sobre compartilhamento e oposição à medição feita por legítimo interesse, além de revogar o consentimento. Escreva para o e-mail acima. A oposição vale para os dados do servidor; para os eventos do kit, o caminho é recusar o rastreamento e usar os canais da Meta.
 
-Como o Focal não tem contas, não temos como saber quais eventos são seus. Para parar o rastreamento, use o ajuste do iPhone. Para os dados que estão com a Meta, você também pode usar os canais da Meta. Você também pode reclamar à ANPD.
+Como o Focal não tem contas, nem o app nem o servidor guardam nome ou e-mail, e por isso nem sempre conseguimos saber quais dados são seus. Para parar o rastreamento, use o ajuste do iPhone. Para os dados que estão com a Meta, você também pode usar os canais da Meta. Você também pode reclamar à ANPD.
 
-## 9. Crianças
+## 10. Crianças
 
 O Focal não é feito para menores de 13 anos. Se você acha que uma criança usou o app e quer que algo seja apagado, fale com a gente.
 
-## 10. Mudanças
+## 11. Mudanças
 
 Quando esta política mudar, a data no topo muda junto.
