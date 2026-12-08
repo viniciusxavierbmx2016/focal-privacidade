@@ -1,12 +1,12 @@
 # Política de Privacidade do Focal
 
-Última atualização: 7 de dezembro de 2026
+Última atualização: 8 de dezembro de 2026
 
 Esta política explica quais dados o Focal usa, para quê, e o que você pode fazer. O responsável pelo Focal é Vinicius Ribeiro. Contato: viniciusxavierbmx2016@gmail.com.
 
 ## 1. Suas fotos ficam no seu iPhone
 
-O Focal não tem contas nem login. Fotos, edições e filtros são processados e guardados só no seu iPhone. Nada disso é enviado para nós nem para ninguém.
+Para usar o Focal você não precisa de conta. Fotos, edições e filtros são processados e guardados só no seu iPhone. Nada disso é enviado para nós nem para ninguém. A conta do Focal é opcional e serve só para liberar no app o Pro comprado pelo site (seção 5).
 
 A câmera é usada para tirar fotos. A biblioteca de Fotos é usada só quando você pede, para importar ou salvar uma foto.
 
@@ -43,11 +43,26 @@ O identificador anônimo e o IDFA ficam guardados cifrados. O servidor não rece
 
 Se você aceitar os cookies, usamos o Meta Pixel para saber de qual anúncio veio a sua visita e se você tocou no botão da App Store. Esses dados vão para a Meta e servem só para medir e melhorar os nossos anúncios. Se você recusar, nada vai para a Meta, e você pode mudar a escolha a qualquer momento no rodapé do site. O site só soma quantos toques cada anúncio recebeu no botão da App Store, sem cookies e sem guardar seu IP ou qualquer dado que identifique você. O link para a App Store leva uma etiqueta da campanha, que a Apple usa para nos mostrar números somados, sem identificar você.
 
-## 5. Para que usamos
+## 5. Compra pelo site e conta do Focal
 
-Para saber quais anúncios funcionam e melhorar os nossos anúncios. Não vendemos seus dados e não mostramos anúncios dentro do Focal.
+Você pode assinar o Focal Pro pelo site, com o pagamento feito pela ApplyFy, e entrar numa conta do Focal no app. A conta existe só para isso: liberar no app o Pro comprado fora da App Store. Quem assina pela App Store continua sem precisar de conta.
 
-## 6. Rastreamento: a escolha é sua
+Quando você compra pelo site, a ApplyFy processa o pagamento (nós não vemos seu cartão) e avisa o servidor de contas do Focal (conta.focalpro.com.br), que guarda:
+
+- seu nome, e-mail e telefone, como informados na compra, cifrados;
+- o plano, o valor, o desconto, o cupom, a forma de pagamento, as datas e a situação da assinatura (em teste, ativa, cancelada, reembolsada);
+- de onde veio a compra: as etiquetas da campanha no link (por exemplo o código de um parceiro) e, se você chegou por um anúncio da Meta, os identificadores desse clique, cifrados. Hoje esses identificadores não são enviados à Meta;
+- se você aceitou receber e-mails de novidades.
+
+Para entrar na conta pelo app, você escolhe Apple, Google ou e-mail com código. Da Apple ou do Google recebemos um identificador da sua conta e o seu e-mail (a Apple pode mandar um endereço que esconde o seu). O identificador fica guardado só como um resumo criptográfico, que não se desfaz, e o e-mail, cifrado. Para mandar o link "Ativar meu Focal" e os códigos de entrada, usamos o serviço de e-mail Resend. Só o responsável pelo Focal acessa esses dados, por um painel com login, e cada acesso fica registrado.
+
+Você pode apagar a conta a qualquer momento no app, em Ajustes → Apagar conta. Isso apaga seu nome, e-mail, telefone, sessões e a ligação com a Apple ou o Google; se você entrou com a Apple, também pedimos à Apple que desfaça a ligação. Os registros das vendas (o número da venda na ApplyFy, o plano, o valor, o cupom e as datas) ficam, sem seu nome, e-mail ou telefone, para a contabilidade. Apagar a conta não cancela a assinatura: para cancelar, use o link que a ApplyFy manda no e-mail da compra ou escreva para o e-mail do topo.
+
+## 6. Para que usamos
+
+Para saber quais anúncios funcionam e melhorar os nossos anúncios, e para entregar o que você comprou pelo site: liberar o Pro no app, mandar o link de ativação e os códigos de entrada. E-mails de novidades, só se você marcou que aceita. Não vendemos seus dados e não mostramos anúncios dentro do Focal.
+
+## 7. Rastreamento: a escolha é sua
 
 Ao abrir o Focal pela primeira vez, o iPhone pode perguntar se você permite o rastreamento.
 
@@ -56,15 +71,18 @@ Ao abrir o Focal pela primeira vez, o iPhone pode perguntar se você permite o r
 
 Você pode mudar isso a qualquer momento em Ajustes do iPhone → Privacidade e Segurança → Rastreamento. O servidor do Focal só usa o IDFA e as informações completas do aparelho na hora da compra, então desligar o rastreamento vale também para as cobranças seguintes.
 
-## 7. Com quem compartilhamos
+## 8. Com quem compartilhamos
 
 - Meta Platforms, pelo kit de medição, pelo servidor do Focal e, no site, pelo Meta Pixel (só se você aceitar os cookies). O uso que a Meta faz dos dados segue a política dela: https://www.facebook.com/privacy/policy
 - Apple: assinaturas são feitas pela App Store. Os dados de pagamento ficam com a Apple, e nós não vemos seu cartão.
-- Cloudflare, que hospeda o servidor do Focal e guarda os dados dele em nosso nome.
+- ApplyFy, que processa os pagamentos feitos pelo site e nos avisa de cada compra. O uso que a ApplyFy faz dos dados da compra segue a política dela.
+- Resend, que envia os e-mails da conta (o link de ativação e os códigos de entrada).
+- Apple e Google, quando você entra na conta com eles: eles ficam sabendo que você entrou no Focal.
+- Cloudflare, que hospeda os servidores do Focal e guarda os dados deles em nosso nome.
 
-Não compartilhamos com mais ninguém. Os dados do servidor ficam guardados fora do Brasil, na Cloudflare, e os enviados à Meta também podem ser tratados fora do Brasil, conforme os termos de proteção de dados de cada uma.
+Não compartilhamos com mais ninguém. Os dados dos servidores ficam guardados fora do Brasil, na Cloudflare, e os enviados à Meta também podem ser tratados fora do Brasil, conforme os termos de proteção de dados de cada uma.
 
-## 8. Por quanto tempo
+## 9. Por quanto tempo
 
 No iPhone, os dados ficam até você apagar a foto ou o app. Fotos apagadas vão para a lixeira do Focal e somem de vez depois de 30 dias. Apagar o app apaga tudo o que está nele.
 
@@ -72,23 +90,27 @@ Na Meta, os dados ficam pelo prazo definido pela Meta. Apagar o app não apaga o
 
 No servidor do Focal, cada dado fica por 13 meses depois do último uso (o último envio à Meta, ou o cadastro, se nenhuma cobrança vier), e depois é apagado sozinho; o IDFA e as informações completas do aparelho, por no máximo duas horas. Apagar o app não apaga o que o servidor já recebeu. Para pedir que apaguemos antes, escreva para o e-mail do topo com o número do pedido (Order ID) que aparece no recibo da Apple.
 
-## 9. Base legal (LGPD)
+No servidor de contas, os dados da conta ficam enquanto ela existir: até você apagar a conta no app ou pedir que apaguemos. Os avisos de pagamento recebidos da ApplyFy ficam cifrados por 40 dias, e uma sessão do app sem uso some depois de 90 dias.
+
+## 10. Base legal (LGPD)
 
 - Rastreamento com o IDFA: o seu consentimento (o "Permitir").
 - Cookies do site (o Meta Pixel): o seu consentimento (o "Aceitar").
 - Medição sem o IDFA, no app e no servidor: o nosso legítimo interesse em medir os nossos anúncios, com o mínimo de dados.
-- Assinaturas: a execução do contrato.
+- Assinaturas, compra pelo site e conta do Focal: a execução do contrato.
+- E-mails de novidades: o seu consentimento (a caixa marcada na compra).
+- A origem da compra pelo site e os identificadores do clique no anúncio: o nosso legítimo interesse em medir os nossos anúncios.
 
-## 10. Seus direitos
+## 11. Seus direitos
 
 Pela LGPD, você pode pedir confirmação, acesso, correção, eliminação, informação sobre compartilhamento e oposição à medição feita por legítimo interesse, além de revogar o consentimento. Escreva para o e-mail acima. A oposição vale para os dados do servidor; para os eventos do kit, o caminho é recusar o rastreamento e usar os canais da Meta.
 
-Como o Focal não tem contas, nem o app nem o servidor guardam nome ou e-mail, e por isso nem sempre conseguimos saber quais dados são seus. Para parar o rastreamento, use o ajuste do iPhone. Para os dados que estão com a Meta, você também pode usar os canais da Meta. Você também pode reclamar à ANPD.
+Se você comprou pelo site ou tem uma conta do Focal, achamos seus dados pelo e-mail da compra ou da conta, e você também pode apagar a conta no próprio app. Se você assinou pela App Store e não tem conta, nem o app nem o servidor de medição guardam nome ou e-mail, e por isso nem sempre conseguimos saber quais dados são seus. Para parar o rastreamento, use o ajuste do iPhone. Para os dados que estão com a Meta, você também pode usar os canais da Meta. Você também pode reclamar à ANPD.
 
-## 11. Crianças
+## 12. Crianças
 
 O Focal não é feito para menores de 13 anos. Se você acha que uma criança usou o app e quer que algo seja apagado, fale com a gente.
 
-## 12. Mudanças
+## 13. Mudanças
 
 Quando esta política mudar, a data no topo muda junto.
