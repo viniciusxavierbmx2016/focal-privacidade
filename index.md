@@ -1,5 +1,7 @@
 # Política de Privacidade do Focal
 
+[English](en/) · [Español](es/)
+
 Última atualização: 8 de dezembro de 2026
 
 Esta política explica quais dados o Focal usa, para quê, e o que você pode fazer. O responsável pelo Focal é Vinicius Ribeiro. Contato: viniciusxavierbmx2016@gmail.com.
