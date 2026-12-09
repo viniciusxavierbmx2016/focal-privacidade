@@ -51,8 +51,10 @@ Quando você compra pelo site, a ApplyFy processa o pagamento (nós não vemos s
 
 - seu nome, e-mail e telefone, como informados na compra, cifrados;
 - o plano, o valor, o desconto, o cupom, a forma de pagamento, as datas e a situação da assinatura (em teste, ativa, cancelada, reembolsada);
-- de onde veio a compra: as etiquetas da campanha no link (por exemplo o código de um parceiro) e, se você chegou por um anúncio da Meta, os identificadores desse clique, cifrados. Hoje esses identificadores não são enviados à Meta;
+- de onde veio a compra: as etiquetas da campanha no link (por exemplo o código de um parceiro) e, se você chegou por um anúncio da Meta, os identificadores desse clique, cifrados;
 - se você aceitou receber e-mails de novidades.
+
+Quando o teste grátis de 7 dias começa, o servidor de contas avisa a Meta de que um teste começou, para medir os nossos anúncios. Vão junto: o seu e-mail só como um resumo criptográfico, que não se desfaz; os identificadores do clique no anúncio, se você chegou por um; o endereço da página da compra, sem nenhum dado seu; e a data. Seu nome, telefone e os dados do pagamento não vão à Meta.
 
 Para entrar na conta pelo app, você escolhe Apple, Google ou e-mail com código. Da Apple ou do Google recebemos um identificador da sua conta e o seu e-mail (a Apple pode mandar um endereço que esconde o seu). O identificador fica guardado só como um resumo criptográfico, que não se desfaz, e o e-mail, cifrado. Para mandar o link "Ativar meu Focal" e os códigos de entrada, usamos o serviço de e-mail Resend. Só o responsável pelo Focal acessa esses dados, por um painel com login, e cada acesso fica registrado.
 
@@ -99,7 +101,7 @@ No servidor de contas, os dados da conta ficam enquanto ela existir: até você 
 - Medição sem o IDFA, no app e no servidor: o nosso legítimo interesse em medir os nossos anúncios, com o mínimo de dados.
 - Assinaturas, compra pelo site e conta do Focal: a execução do contrato.
 - E-mails de novidades: o seu consentimento (a caixa marcada na compra).
-- A origem da compra pelo site e os identificadores do clique no anúncio: o nosso legítimo interesse em medir os nossos anúncios.
+- A origem da compra pelo site, os identificadores do clique no anúncio e o aviso do teste grátis à Meta: o nosso legítimo interesse em medir os nossos anúncios.
 
 ## 11. Seus direitos
 
