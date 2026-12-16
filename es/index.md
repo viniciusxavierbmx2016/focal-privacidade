@@ -48,13 +48,13 @@ El identificador anónimo y el IDFA se guardan cifrados. El servidor no recibe f
 
 ## 4. El sitio web focalpro.com.br
 
-El Meta Pixel se carga en cada visita al sitio web, en los tres idiomas, para saber de qué anuncio llegó la visita y si tocaste el botón de la App Store o el del checkout. Para eso, el sitio guarda en tu navegador:
+El Meta Pixel se carga en cada visita al sitio web, en los tres idiomas, para saber de qué anuncio llegó la visita, si tocaste el botón de la App Store y si enviaste el formulario antes del checkout (sección 5). Para eso, el sitio guarda en tu navegador:
 
 - un identificador propio del visitante: un código aleatorio en la cookie `focal_v`, de focalpro.com.br, por hasta 400 días. Vincula las visitas del mismo navegador, sin decir quién eres;
 - el origen de la visita: el código del anuncio o de la campaña y las etiquetas utm del enlace, y el identificador del clic de Meta (fbclid);
 - las cookies `_fbp` y `_fbc`, de Meta, por hasta 90 días.
 
-En cada visita y en cada toque en el checkout, el pixel y el servidor de cuentas (sección 5) envían el evento a Meta con la dirección IP, el navegador, la página, los identificadores del clic (fbp, fbc y fbclid) y el identificador del visitante solo como resumen criptográfico (hash). De las visitas, el servidor guarda solo cuántas hubo por día y por anuncio.
+En cada visita, el pixel y el servidor de cuentas (sección 5) envían el evento a Meta con la dirección IP, el navegador, la página, los identificadores del clic (fbp, fbc y fbclid) y el identificador del visitante solo como resumen criptográfico (hash). De las visitas, el servidor guarda solo cuántas hubo por día y por anuncio. El toque en el checkout no va a Meta: solo queda guardado en el servidor de cuentas.
 
 Si no lo quieres, toca "Rechazar" ("Recusar" en la página en portugués) en el aviso de cookies, o después "Cookies", en el pie de página del sitio. Desde entonces, en este navegador, el pixel no se carga, el sitio no envía nada más a Meta ni al servidor de cuentas, y las cookies de arriba se borran. Lo que salió antes del "Rechazar" queda con Meta, por el plazo que defina Meta.
 
