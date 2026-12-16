@@ -43,13 +43,13 @@ O identificador anônimo e o IDFA ficam guardados cifrados. O servidor não rece
 
 ## 4. O site focalpro.com.br
 
-O Meta Pixel carrega em toda visita ao site, nas três línguas, para saber de qual anúncio veio a visita e se você tocou no botão da App Store ou no do checkout. Para isso, o site guarda no seu navegador:
+O Meta Pixel carrega em toda visita ao site, nas três línguas, para saber de qual anúncio veio a visita, se você tocou no botão da App Store e se enviou o formulário antes do checkout (seção 5). Para isso, o site guarda no seu navegador:
 
 - um id próprio do visitante: um código aleatório no cookie `focal_v`, do focalpro.com.br, por até 400 dias. Ele liga as visitas do mesmo navegador, sem dizer quem você é;
 - a origem da visita: o código do anúncio ou da campanha e as etiquetas utm do link, e o identificador do clique da Meta (fbclid);
 - os cookies `_fbp` e `_fbc`, da Meta, por até 90 dias.
 
-A cada visita e a cada toque no checkout, o pixel e o servidor de contas (seção 5) mandam o evento à Meta com o endereço IP, o navegador, a página, os identificadores do clique (fbp, fbc e fbclid) e o id do visitante só como resumo criptográfico. Das visitas, o servidor guarda só quantas houve por dia e por anúncio.
+A cada visita, o pixel e o servidor de contas (seção 5) mandam o evento à Meta com o endereço IP, o navegador, a página, os identificadores do clique (fbp, fbc e fbclid) e o id do visitante só como resumo criptográfico. Das visitas, o servidor guarda só quantas houve por dia e por anúncio. O toque no checkout não vai à Meta: só fica guardado no servidor de contas.
 
 Se você não quiser, toque em "Recusar" no aviso de cookies, ou depois em "Cookies", no rodapé do site. Dali em diante, neste navegador, o pixel não carrega, o site não manda mais nada à Meta nem ao servidor de contas, e os cookies acima são apagados. O que saiu antes do "Recusar" fica com a Meta, pelo prazo dela.
 

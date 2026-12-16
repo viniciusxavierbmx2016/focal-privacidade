@@ -48,13 +48,13 @@ The anonymous identifier and the IDFA are stored encrypted. The server does not 
 
 ## 4. The website focalpro.com.br
 
-The Meta Pixel loads on every visit to the website, in all three languages, to learn which ad the visit came from and whether you tapped the App Store button or the checkout button. For this, the site stores in your browser:
+The Meta Pixel loads on every visit to the website, in all three languages, to learn which ad the visit came from, whether you tapped the App Store button, and whether you sent the form before the checkout (section 5). For this, the site stores in your browser:
 
 - its own visitor ID: a random code in the `focal_v` cookie, from focalpro.com.br, for up to 400 days. It links visits from the same browser, without saying who you are;
 - where the visit came from: the ad or campaign code and the utm tags in the link, and Meta's click identifier (fbclid);
 - Meta's `_fbp` and `_fbc` cookies, for up to 90 days.
 
-With each visit and each tap on the checkout, the pixel and the accounts server (section 5) send the event to Meta with the IP address, the browser, the page, the click identifiers (fbp, fbc, and fbclid), and the visitor ID only as a cryptographic hash. Of the visits, the server keeps only how many there were per day and per ad.
+With each visit, the pixel and the accounts server (section 5) send the event to Meta with the IP address, the browser, the page, the click identifiers (fbp, fbc, and fbclid), and the visitor ID only as a cryptographic hash. Of the visits, the server keeps only how many there were per day and per ad. The tap on the checkout does not go to Meta: it is only stored on the accounts server.
 
 If you don't want this, tap "Decline" ("Recusar" on the Portuguese page) on the cookie notice, or later tap "Cookies" in the site footer. From then on, in this browser, the pixel does not load, the site sends nothing more to Meta or to the accounts server, and the cookies above are deleted. What was sent before "Decline" stays with Meta, for the period Meta sets.
 
