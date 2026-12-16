@@ -64,7 +64,7 @@ The site also counts how many taps each ad got on the App Store button, without 
 
 You can subscribe to Focal Pro on the website, with payment handled by ApplyFy, and sign in to a Focal account in the app. The account exists only for this: to unlock in the app the Pro bought outside the App Store. If you subscribe through the App Store, you still don't need an account.
 
-On the Portuguese page of the website, before the checkout, a form asks for your name, email, phone number (WhatsApp), and CPF (the Brazilian taxpayer number). They are used to link your free trial to the ad that brought you and to contact you about your access to Pro. The accounts server stores the name, email, and phone number encrypted. To find the right purchase, it also stores a cryptographic hash of the email, the phone number, and the CPF, made with a secret key. The CPF is stored only this way, never as text. From the tap on the checkout and the form, the server also stores the chosen plan, the page, where the visit came from, the click identifiers, and the visitor ID, plus the IP address and the browser, encrypted and only for 30 days. The form has a box, unchecked, to receive news by email: we send news only if you check it.
+On the Portuguese page of the website, before the checkout, a form asks for your name, email, phone number (WhatsApp), and CPF (the Brazilian taxpayer number). With them, the ApplyFy checkout arrives already filled in. They are also used to link your free trial to the ad that brought you and to contact you about your access to Pro. The accounts server stores the name, email, and phone number encrypted. To find the right purchase, it also stores a cryptographic hash of the email, the phone number, and the CPF, made with a secret key. The CPF is stored only this way, never as text. From the tap on the checkout and the form, the server also stores the chosen plan, the page, where the visit came from, the click identifiers, and the visitor ID, plus the IP address and the browser, encrypted and only for 30 days. The form has a box, unchecked, to receive news by email: we send news only if you check it.
 
 When you buy on the website, ApplyFy processes the payment (we do not see your card) and notifies the Focal accounts server (conta.focalpro.com.br), which stores:
 
@@ -73,7 +73,7 @@ When you buy on the website, ApplyFy processes the payment (we do not see your c
 - where the purchase came from: the campaign tags in the link (for example a partner's code) and, if you arrived through a Meta ad, the identifiers of that click, encrypted;
 - whether you agreed to receive news emails.
 
-When you send the form and when the 7-day free trial starts, the site and the accounts server notify Meta, to measure our ads. Sent with it: your email, phone number, and name, only as cryptographic hashes, which Meta compares with its own to find out whether an ad brought you; the IP address and the browser used on the site; the ad click identifiers (fbp, fbc, and fbclid), if you arrived through one; the visitor ID, also as a hash; the address of the page, with none of your data; and the date. The site and Focal's servers never send Meta your CPF or your payment details. "Decline" on the site (section 4) turns off the site's notices, the form's included. The free trial notice comes from the accounts server, with the purchase data; to object to it, write to the email at the top.
+When you send the form, when the 7-day free trial starts, and at the first payment of each subscription, the site and the accounts server notify Meta, to measure our ads. Renewals are not sent. Sent with it: your email, phone number, and name, only as cryptographic hashes, which Meta compares with its own to find out whether an ad brought you; the country; the IP address and the browser used on the site; the ad click identifiers (fbp, fbc, and fbclid), if you arrived through one; the visitor ID, also as a hash; the address of the page, with none of your data; the date; and, at the first payment, the amount and the currency. The site and Focal's servers never send Meta your CPF or any other payment details. "Decline" on the site (section 4) turns off the site's notices, the form's included. The free trial and first payment notices come from the accounts server, with the purchase data; to object to them, write to the email at the top.
 
 To sign in to the account through the app, you choose Apple, Google, or email with a code. From Apple or Google we receive an identifier for your account and your email (Apple may send an address that hides yours). The identifier is stored only as a cryptographic hash, which cannot be reversed, and the email is stored encrypted. To send the "Activate my Focal" link and the sign-in codes, we use the email service Resend. Only the person responsible for Focal accesses this data, through a panel with a login, and every access is logged.
 
@@ -81,7 +81,7 @@ You can delete your account at any time in the app, under Settings → Delete ac
 
 ## 6. What we use it for
 
-To learn which ads work and improve our ads, and for purchases on the website: contacting you about your access, unlocking Pro in the app, and sending the activation link and sign-in codes. News emails, only if you checked that you accept them. We do not sell your data and we do not show ads inside Focal.
+To learn which ads work and improve our ads, and for purchases on the website: filling in the checkout with the form data, contacting you about your access, unlocking Pro in the app, and sending the activation link and sign-in codes. News emails, only if you checked that you accept them. We do not sell your data and we do not show ads inside Focal.
 
 ## 7. Tracking: the choice is yours
 
@@ -118,9 +118,9 @@ On the accounts server, the account data is kept as long as the account exists: 
 - Tracking with the IDFA: your consent (the "Allow").
 - On the Portuguese page of the website, the Meta Pixel, the visitor ID, where the visit came from, and the events sent to Meta: our legitimate interest in measuring our ads, with "Decline" always at hand (section 4). On the English and Spanish pages: your consent (the "Accept").
 - Measurement without the IDFA, in the app and on the server: our legitimate interest in measuring our ads, with the minimum of data.
-- Subscriptions, purchase on the website, the Focal account, and the form before the checkout, for contacting you about your access: the performance of the contract and of the steps before it, at your request.
+- Subscriptions, purchase on the website, the Focal account, and the form before the checkout, for filling in the checkout and contacting you about your access: the performance of the contract and of the steps before it, at your request.
 - News emails: your consent (the box checked in the website form or at purchase).
-- The origin of the purchase on the website, the ad click identifiers, linking the form and the free trial to the ad, and the form and free trial notices to Meta (with the email, phone number, and name as cryptographic hashes, the IP, and the browser): our legitimate interest in measuring our ads.
+- The origin of the purchase on the website, the ad click identifiers, linking the form and the free trial to the ad, and the form, free trial, and first payment notices to Meta (with the email, phone number, and name as cryptographic hashes, the IP, and the browser): our legitimate interest in measuring our ads.
 
 ## 11. Your rights
 
