@@ -7,7 +7,7 @@ lang: en
 [Português](../) · [Español](../es/)
 
 
-Last updated: December 8, 2026
+Last updated: December 16, 2026
 
 This policy explains what data Focal uses, what for, and what you can do. The person responsible for Focal is Vinicius Ribeiro. Contact: viniciusxavierbmx2016@gmail.com.
 
@@ -48,11 +48,23 @@ The anonymous identifier and the IDFA are stored encrypted. The server does not 
 
 ## 4. The website focalpro.com.br
 
-If you accept cookies, we use the Meta Pixel to learn which ad your visit came from and whether you tapped the App Store button. This data goes to Meta and is used only to measure and improve our ads. If you decline, nothing goes to Meta, and you can change your choice at any time in the site footer. The site only counts how many taps each ad got on the App Store button, without cookies and without storing your IP or any data that identifies you. The link to the App Store carries a campaign tag, which Apple uses to show us aggregated numbers, without identifying you.
+On the Portuguese page of the website, the Meta Pixel loads on every visit, to learn which ad the visit came from, whether you tapped the App Store button, and whether you sent the form before the checkout (section 5). For this, the site stores in your browser:
+
+- its own visitor ID: a random code in the `focal_v` cookie, from focalpro.com.br, for up to 400 days. It links visits from the same browser, without saying who you are;
+- where the visit came from: the ad or campaign code and the utm tags in the link, and Meta's click identifier (fbclid);
+- Meta's `_fbp` and `_fbc` cookies, for up to 90 days.
+
+With each visit, the pixel and the accounts server (section 5) send the event to Meta with the IP address, the browser, the page, the click identifiers (fbp, fbc, and fbclid), and the visitor ID only as a cryptographic hash. Of the visits, the server keeps only how many there were per day and per ad. The tap on the checkout does not go to Meta: it is only stored on the accounts server.
+
+If you don't want this, tap "Decline" ("Recusar" on the Portuguese page) on the cookie notice, or later tap "Cookies" in the site footer. From then on, in this browser, the pixel does not load, the site sends nothing more to Meta or to the accounts server, and the cookies above are deleted. What was sent before "Decline" stays with Meta, for the period Meta sets. On the English and Spanish pages of the website, the pixel loads, and the site stores what is listed above, only if you tap "Accept".
+
+The site also counts how many taps each ad got on the App Store button, without cookies and without storing your IP or any data that identifies you. The link to the App Store carries a campaign tag, which Apple uses to show us aggregated numbers, without identifying you.
 
 ## 5. Purchase on the website and your Focal account
 
 You can subscribe to Focal Pro on the website, with payment handled by ApplyFy, and sign in to a Focal account in the app. The account exists only for this: to unlock in the app the Pro bought outside the App Store. If you subscribe through the App Store, you still don't need an account.
+
+On the Portuguese page of the website, before the checkout, a form asks for your name, email, phone number (WhatsApp), and CPF (the Brazilian taxpayer number). They are used to link your free trial to the ad that brought you and to contact you about your access to Pro. The accounts server stores the name, email, and phone number encrypted. To find the right purchase, it also stores a cryptographic hash of the email, the phone number, and the CPF, made with a secret key. The CPF is stored only this way, never as text. From the tap on the checkout and the form, the server also stores the chosen plan, the page, where the visit came from, the click identifiers, and the visitor ID, plus the IP address and the browser, encrypted and only for 30 days. The form has a box, unchecked, to receive news by email: we send news only if you check it.
 
 When you buy on the website, ApplyFy processes the payment (we do not see your card) and notifies the Focal accounts server (conta.focalpro.com.br), which stores:
 
@@ -61,7 +73,7 @@ When you buy on the website, ApplyFy processes the payment (we do not see your c
 - where the purchase came from: the campaign tags in the link (for example a partner's code) and, if you arrived through a Meta ad, the identifiers of that click, encrypted;
 - whether you agreed to receive news emails.
 
-When the 7-day free trial starts, the accounts server tells Meta that a trial has started, to measure our ads. Sent with it: your email only as a cryptographic hash, which cannot be reversed; the ad click identifiers, if you arrived through one; the address of the purchase page, with none of your data; and the date. Your name, phone number, and payment details are not sent to Meta.
+When you send the form and when the 7-day free trial starts, the site and the accounts server notify Meta, to measure our ads. Sent with it: your email, phone number, and name, only as cryptographic hashes, which Meta compares with its own to find out whether an ad brought you; the IP address and the browser used on the site; the ad click identifiers (fbp, fbc, and fbclid), if you arrived through one; the visitor ID, also as a hash; the address of the page, with none of your data; and the date. The site and Focal's servers never send Meta your CPF or your payment details. "Decline" on the site (section 4) turns off the site's notices, the form's included. The free trial notice comes from the accounts server, with the purchase data; to object to it, write to the email at the top.
 
 To sign in to the account through the app, you choose Apple, Google, or email with a code. From Apple or Google we receive an identifier for your account and your email (Apple may send an address that hides yours). The identifier is stored only as a cryptographic hash, which cannot be reversed, and the email is stored encrypted. To send the "Activate my Focal" link and the sign-in codes, we use the email service Resend. Only the person responsible for Focal accesses this data, through a panel with a login, and every access is logged.
 
@@ -69,7 +81,7 @@ You can delete your account at any time in the app, under Settings → Delete ac
 
 ## 6. What we use it for
 
-To learn which ads work and improve our ads, and to deliver what you bought on the website: unlocking Pro in the app and sending the activation link and sign-in codes. News emails, only if you checked that you accept them. We do not sell your data and we do not show ads inside Focal.
+To learn which ads work and improve our ads, and for purchases on the website: contacting you about your access, unlocking Pro in the app, and sending the activation link and sign-in codes. News emails, only if you checked that you accept them. We do not sell your data and we do not show ads inside Focal.
 
 ## 7. Tracking: the choice is yours
 
@@ -82,7 +94,7 @@ You can change this at any time in iPhone Settings → Privacy & Security → Tr
 
 ## 8. Who we share with
 
-- Meta Platforms, through the measurement kit, the Focal server, and, on the website, the Meta Pixel (only if you accept cookies). Meta's use of the data follows its own policy: https://www.facebook.com/privacy/policy
+- Meta Platforms, through the measurement kit, Focal's servers, and, on the website, the Meta Pixel (section 4). Meta's use of the data follows its own policy: https://www.facebook.com/privacy/policy
 - Apple: subscriptions are made through the App Store. Payment data stays with Apple, and we do not see your card.
 - ApplyFy, which processes payments made on the website and notifies us of each purchase. ApplyFy's use of the purchase data follows its own policy.
 - Resend, which sends the account emails (the activation link and the sign-in codes).
@@ -99,22 +111,22 @@ At Meta, data stays for the period set by Meta. Deleting the app does not delete
 
 On the Focal server, each piece of data is kept for 13 months after its last use (the last send to Meta, or the registration, if no charge comes in), and then it is deleted automatically; the IDFA and the full device information, for at most two hours. Deleting the app does not delete what the server has already received. To ask us to delete it sooner, write to the email at the top with the order number (Order ID) shown on your Apple receipt.
 
-On the accounts server, the account data is kept as long as the account exists: until you delete the account in the app or ask us to delete it. Payment notices received from ApplyFy are kept encrypted for 40 days, and an unused app session expires after 90 days.
+On the accounts server, the account data is kept as long as the account exists: until you delete the account in the app or ask us to delete it. The data from the checkout tap and the form of those who started the free trial is kept like the purchase data: as long as the account exists, or until you ask us to delete it. For those who did not start the trial, the form, the checkout tap, and the record of the order opened at checkout are deleted automatically after 90 days. The exception: if you checked the news box, your registration stays until you leave the list, through the link in every news email or by asking at the email at the top; after that, we delete it within 90 days. The IP address and the browser are deleted automatically after 30 days. Payment notices received from ApplyFy are kept encrypted for 40 days, and an unused app session expires after 90 days.
 
 ## 10. Legal basis (LGPD)
 
 - Tracking with the IDFA: your consent (the "Allow").
-- Website cookies (the Meta Pixel): your consent (the "Accept").
+- On the Portuguese page of the website, the Meta Pixel, the visitor ID, where the visit came from, and the events sent to Meta: our legitimate interest in measuring our ads, with "Decline" always at hand (section 4). On the English and Spanish pages: your consent (the "Accept").
 - Measurement without the IDFA, in the app and on the server: our legitimate interest in measuring our ads, with the minimum of data.
-- Subscriptions, purchase on the website, and the Focal account: the performance of the contract.
-- News emails: your consent (the box checked at purchase).
-- The origin of the purchase on the website, the ad click identifiers, and the free trial notice to Meta: our legitimate interest in measuring our ads.
+- Subscriptions, purchase on the website, the Focal account, and the form before the checkout, for contacting you about your access: the performance of the contract and of the steps before it, at your request.
+- News emails: your consent (the box checked in the website form or at purchase).
+- The origin of the purchase on the website, the ad click identifiers, linking the form and the free trial to the ad, and the form and free trial notices to Meta (with the email, phone number, and name as cryptographic hashes, the IP, and the browser): our legitimate interest in measuring our ads.
 
 ## 11. Your rights
 
-Under the LGPD, you can request confirmation, access, correction, deletion, information about sharing, and objection to measurement done under legitimate interest, as well as withdraw your consent. Write to the email above. Objection applies to the server data; for the kit's events, the way is to decline tracking and use Meta's channels.
+Under the LGPD, you can request confirmation, access, correction, deletion, information about sharing, and objection to measurement done under legitimate interest, as well as withdraw your consent. Write to the email above. Objection applies to the server data; for the kit's events, the way is to decline tracking and use Meta's channels. On the website, "Decline" on the cookie notice already works as the objection, in that browser.
 
-If you bought on the website or have a Focal account, we find your data by the purchase or account email, and you can also delete the account in the app itself. If you subscribed through the App Store and have no account, neither the app nor the measurement server stores a name or email, so we cannot always tell which data is yours. To stop tracking, use the iPhone setting. For data held by Meta, you can also use Meta's channels. You can also file a complaint with the ANPD (Brazil's national data protection authority).
+If you bought on the website, filled in the form before the checkout, or have a Focal account, we find your data by the email of the purchase, the form, or the account, and you can also delete the account in the app itself. If you subscribed through the App Store and have no account, neither the app nor the measurement server stores a name or email, so we cannot always tell which data is yours. To stop tracking, use the iPhone setting. For data held by Meta, you can also use Meta's channels. You can also file a complaint with the ANPD (Brazil's national data protection authority).
 
 ## 12. Children
 

@@ -2,7 +2,7 @@
 
 [English](en/) · [Español](es/)
 
-Última atualização: 8 de dezembro de 2026
+Última atualização: 16 de dezembro de 2026
 
 Esta política explica quais dados o Focal usa, para quê, e o que você pode fazer. O responsável pelo Focal é Vinicius Ribeiro. Contato: viniciusxavierbmx2016@gmail.com.
 
@@ -43,11 +43,23 @@ O identificador anônimo e o IDFA ficam guardados cifrados. O servidor não rece
 
 ## 4. O site focalpro.com.br
 
-Se você aceitar os cookies, usamos o Meta Pixel para saber de qual anúncio veio a sua visita e se você tocou no botão da App Store. Esses dados vão para a Meta e servem só para medir e melhorar os nossos anúncios. Se você recusar, nada vai para a Meta, e você pode mudar a escolha a qualquer momento no rodapé do site. O site só soma quantos toques cada anúncio recebeu no botão da App Store, sem cookies e sem guardar seu IP ou qualquer dado que identifique você. O link para a App Store leva uma etiqueta da campanha, que a Apple usa para nos mostrar números somados, sem identificar você.
+Na página em português do site, o Meta Pixel carrega em toda visita, para saber de qual anúncio veio a visita, se você tocou no botão da App Store e se enviou o formulário antes do checkout (seção 5). Para isso, o site guarda no seu navegador:
+
+- um id próprio do visitante: um código aleatório no cookie `focal_v`, do focalpro.com.br, por até 400 dias. Ele liga as visitas do mesmo navegador, sem dizer quem você é;
+- a origem da visita: o código do anúncio ou da campanha e as etiquetas utm do link, e o identificador do clique da Meta (fbclid);
+- os cookies `_fbp` e `_fbc`, da Meta, por até 90 dias.
+
+A cada visita, o pixel e o servidor de contas (seção 5) mandam o evento à Meta com o endereço IP, o navegador, a página, os identificadores do clique (fbp, fbc e fbclid) e o id do visitante só como resumo criptográfico. Das visitas, o servidor guarda só quantas houve por dia e por anúncio. O toque no checkout não vai à Meta: só fica guardado no servidor de contas.
+
+Se você não quiser, toque em "Recusar" no aviso de cookies, ou depois em "Cookies", no rodapé do site. Dali em diante, neste navegador, o pixel não carrega, o site não manda mais nada à Meta nem ao servidor de contas, e os cookies acima são apagados. O que saiu antes do "Recusar" fica com a Meta, pelo prazo dela. Nas páginas em inglês e em espanhol do site, o pixel só carrega, e o site só guarda o que está acima, se você tocar em "Aceitar".
+
+O site também soma quantos toques cada anúncio recebeu no botão da App Store, sem cookies e sem guardar seu IP ou qualquer dado que identifique você. O link para a App Store leva uma etiqueta da campanha, que a Apple usa para nos mostrar números somados, sem identificar você.
 
 ## 5. Compra pelo site e conta do Focal
 
 Você pode assinar o Focal Pro pelo site, com o pagamento feito pela ApplyFy, e entrar numa conta do Focal no app. A conta existe só para isso: liberar no app o Pro comprado fora da App Store. Quem assina pela App Store continua sem precisar de conta.
+
+Na página em português do site, antes do checkout, um formulário pede o seu nome, e-mail, telefone (WhatsApp) e CPF. Eles servem para ligar o seu teste grátis ao anúncio que trouxe você e para falarmos com você sobre o acesso ao Pro. O servidor de contas guarda o nome, o e-mail e o telefone cifrados. Para achar a compra certa, guarda também um resumo criptográfico do e-mail, do telefone e do CPF, feito com uma chave secreta. O CPF só fica assim, nunca em texto. Do toque no checkout e do formulário, o servidor também guarda o plano escolhido, a página, a origem da visita, os identificadores do clique e o id do visitante, e ainda o endereço IP e o navegador, cifrados e só por 30 dias. No formulário há uma caixa, desmarcada, para receber novidades por e-mail: só mandamos novidades se você marcar.
 
 Quando você compra pelo site, a ApplyFy processa o pagamento (nós não vemos seu cartão) e avisa o servidor de contas do Focal (conta.focalpro.com.br), que guarda:
 
@@ -56,7 +68,7 @@ Quando você compra pelo site, a ApplyFy processa o pagamento (nós não vemos s
 - de onde veio a compra: as etiquetas da campanha no link (por exemplo o código de um parceiro) e, se você chegou por um anúncio da Meta, os identificadores desse clique, cifrados;
 - se você aceitou receber e-mails de novidades.
 
-Quando o teste grátis de 7 dias começa, o servidor de contas avisa a Meta de que um teste começou, para medir os nossos anúncios. Vão junto: o seu e-mail só como um resumo criptográfico, que não se desfaz; os identificadores do clique no anúncio, se você chegou por um; o endereço da página da compra, sem nenhum dado seu; e a data. Seu nome, telefone e os dados do pagamento não vão à Meta.
+Quando você envia o formulário e quando o teste grátis de 7 dias começa, o site e o servidor de contas avisam a Meta, para medir os nossos anúncios. Vão junto: o seu e-mail, telefone e nome, só como resumos criptográficos, que a Meta compara com os dela para saber se um anúncio trouxe você; o endereço IP e o navegador usados no site; os identificadores do clique no anúncio (fbp, fbc e fbclid), se você chegou por um; o id do visitante, também em resumo; o endereço da página, sem nenhum dado seu; e a data. O site e os servidores do Focal nunca mandam à Meta o seu CPF nem os dados do pagamento. O "Recusar" do site (seção 4) desliga os avisos do site, o do formulário inclusive. O do teste grátis parte do servidor de contas, com os dados da compra; para se opor a ele, escreva para o e-mail do topo.
 
 Para entrar na conta pelo app, você escolhe Apple, Google ou e-mail com código. Da Apple ou do Google recebemos um identificador da sua conta e o seu e-mail (a Apple pode mandar um endereço que esconde o seu). O identificador fica guardado só como um resumo criptográfico, que não se desfaz, e o e-mail, cifrado. Para mandar o link "Ativar meu Focal" e os códigos de entrada, usamos o serviço de e-mail Resend. Só o responsável pelo Focal acessa esses dados, por um painel com login, e cada acesso fica registrado.
 
@@ -64,7 +76,7 @@ Você pode apagar a conta a qualquer momento no app, em Ajustes → Apagar conta
 
 ## 6. Para que usamos
 
-Para saber quais anúncios funcionam e melhorar os nossos anúncios, e para entregar o que você comprou pelo site: liberar o Pro no app, mandar o link de ativação e os códigos de entrada. E-mails de novidades, só se você marcou que aceita. Não vendemos seus dados e não mostramos anúncios dentro do Focal.
+Para saber quais anúncios funcionam e melhorar os nossos anúncios, e para a compra pelo site: falar com você sobre o acesso, liberar o Pro no app, mandar o link de ativação e os códigos de entrada. E-mails de novidades, só se você marcou que aceita. Não vendemos seus dados e não mostramos anúncios dentro do Focal.
 
 ## 7. Rastreamento: a escolha é sua
 
@@ -77,7 +89,7 @@ Você pode mudar isso a qualquer momento em Ajustes do iPhone → Privacidade e 
 
 ## 8. Com quem compartilhamos
 
-- Meta Platforms, pelo kit de medição, pelo servidor do Focal e, no site, pelo Meta Pixel (só se você aceitar os cookies). O uso que a Meta faz dos dados segue a política dela: https://www.facebook.com/privacy/policy
+- Meta Platforms, pelo kit de medição, pelos servidores do Focal e, no site, pelo Meta Pixel (seção 4). O uso que a Meta faz dos dados segue a política dela: https://www.facebook.com/privacy/policy
 - Apple: assinaturas são feitas pela App Store. Os dados de pagamento ficam com a Apple, e nós não vemos seu cartão.
 - ApplyFy, que processa os pagamentos feitos pelo site e nos avisa de cada compra. O uso que a ApplyFy faz dos dados da compra segue a política dela.
 - Resend, que envia os e-mails da conta (o link de ativação e os códigos de entrada).
@@ -94,22 +106,22 @@ Na Meta, os dados ficam pelo prazo definido pela Meta. Apagar o app não apaga o
 
 No servidor do Focal, cada dado fica por 13 meses depois do último uso (o último envio à Meta, ou o cadastro, se nenhuma cobrança vier), e depois é apagado sozinho; o IDFA e as informações completas do aparelho, por no máximo duas horas. Apagar o app não apaga o que o servidor já recebeu. Para pedir que apaguemos antes, escreva para o e-mail do topo com o número do pedido (Order ID) que aparece no recibo da Apple.
 
-No servidor de contas, os dados da conta ficam enquanto ela existir: até você apagar a conta no app ou pedir que apaguemos. Os avisos de pagamento recebidos da ApplyFy ficam cifrados por 40 dias, e uma sessão do app sem uso some depois de 90 dias.
+No servidor de contas, os dados da conta ficam enquanto ela existir: até você apagar a conta no app ou pedir que apaguemos. Os do toque no checkout e do formulário de quem começou o teste grátis ficam como os da compra: enquanto a conta existir, ou até você pedir que apaguemos. De quem não começou o teste, o formulário, o toque no checkout e o registro do pedido aberto no checkout são apagados sozinhos depois de 90 dias. A exceção: se você marcou a caixa das novidades, o seu cadastro fica até você sair da lista, pelo link que vai em cada e-mail de novidades ou pedindo pelo e-mail do topo; depois disso, apagamos em até 90 dias. O endereço IP e o navegador são apagados sozinhos depois de 30 dias. Os avisos de pagamento recebidos da ApplyFy ficam cifrados por 40 dias, e uma sessão do app sem uso some depois de 90 dias.
 
 ## 10. Base legal (LGPD)
 
 - Rastreamento com o IDFA: o seu consentimento (o "Permitir").
-- Cookies do site (o Meta Pixel): o seu consentimento (o "Aceitar").
+- Na página em português do site, o Meta Pixel, o id do visitante, a origem da visita e os eventos mandados à Meta: o nosso legítimo interesse em medir os nossos anúncios, com o "Recusar" sempre à mão (seção 4). Nas páginas em inglês e em espanhol: o seu consentimento (o "Aceitar").
 - Medição sem o IDFA, no app e no servidor: o nosso legítimo interesse em medir os nossos anúncios, com o mínimo de dados.
-- Assinaturas, compra pelo site e conta do Focal: a execução do contrato.
-- E-mails de novidades: o seu consentimento (a caixa marcada na compra).
-- A origem da compra pelo site, os identificadores do clique no anúncio e o aviso do teste grátis à Meta: o nosso legítimo interesse em medir os nossos anúncios.
+- Assinaturas, compra pelo site, conta do Focal e o formulário antes do checkout, para o contato sobre o acesso: a execução do contrato e dos passos que vêm antes dele, a seu pedido.
+- E-mails de novidades: o seu consentimento (a caixa marcada no formulário do site ou na compra).
+- A origem da compra pelo site, os identificadores do clique no anúncio, a ligação do formulário e do teste grátis ao anúncio, e os avisos do formulário e do teste grátis à Meta (com o e-mail, o telefone e o nome em resumo criptográfico, o IP e o navegador): o nosso legítimo interesse em medir os nossos anúncios.
 
 ## 11. Seus direitos
 
-Pela LGPD, você pode pedir confirmação, acesso, correção, eliminação, informação sobre compartilhamento e oposição à medição feita por legítimo interesse, além de revogar o consentimento. Escreva para o e-mail acima. A oposição vale para os dados do servidor; para os eventos do kit, o caminho é recusar o rastreamento e usar os canais da Meta.
+Pela LGPD, você pode pedir confirmação, acesso, correção, eliminação, informação sobre compartilhamento e oposição à medição feita por legítimo interesse, além de revogar o consentimento. Escreva para o e-mail acima. A oposição vale para os dados do servidor; para os eventos do kit, o caminho é recusar o rastreamento e usar os canais da Meta. No site, o "Recusar" do aviso de cookies já faz a oposição, naquele navegador.
 
-Se você comprou pelo site ou tem uma conta do Focal, achamos seus dados pelo e-mail da compra ou da conta, e você também pode apagar a conta no próprio app. Se você assinou pela App Store e não tem conta, nem o app nem o servidor de medição guardam nome ou e-mail, e por isso nem sempre conseguimos saber quais dados são seus. Para parar o rastreamento, use o ajuste do iPhone. Para os dados que estão com a Meta, você também pode usar os canais da Meta. Você também pode reclamar à ANPD.
+Se você comprou pelo site, preencheu o formulário antes do checkout ou tem uma conta do Focal, achamos seus dados pelo e-mail da compra, do formulário ou da conta, e você também pode apagar a conta no próprio app. Se você assinou pela App Store e não tem conta, nem o app nem o servidor de medição guardam nome ou e-mail, e por isso nem sempre conseguimos saber quais dados são seus. Para parar o rastreamento, use o ajuste do iPhone. Para os dados que estão com a Meta, você também pode usar os canais da Meta. Você também pode reclamar à ANPD.
 
 ## 12. Crianças
 
