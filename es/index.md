@@ -48,7 +48,7 @@ El identificador anónimo y el IDFA se guardan cifrados. El servidor no recibe f
 
 ## 4. El sitio web focalpro.com.br
 
-El Meta Pixel se carga en cada visita al sitio web, en los tres idiomas, para saber de qué anuncio llegó la visita, si tocaste el botón de la App Store y si enviaste el formulario antes del checkout (sección 5). Para eso, el sitio guarda en tu navegador:
+En la página en portugués del sitio web, el Meta Pixel se carga en cada visita, para saber de qué anuncio llegó la visita, si tocaste el botón de la App Store y si enviaste el formulario antes del checkout (sección 5). Para eso, el sitio guarda en tu navegador:
 
 - un identificador propio del visitante: un código aleatorio en la cookie `focal_v`, de focalpro.com.br, por hasta 400 días. Vincula las visitas del mismo navegador, sin decir quién eres;
 - el origen de la visita: el código del anuncio o de la campaña y las etiquetas utm del enlace, y el identificador del clic de Meta (fbclid);
@@ -56,7 +56,7 @@ El Meta Pixel se carga en cada visita al sitio web, en los tres idiomas, para sa
 
 En cada visita, el pixel y el servidor de cuentas (sección 5) envían el evento a Meta con la dirección IP, el navegador, la página, los identificadores del clic (fbp, fbc y fbclid) y el identificador del visitante solo como resumen criptográfico (hash). De las visitas, el servidor guarda solo cuántas hubo por día y por anuncio. El toque en el checkout no va a Meta: solo queda guardado en el servidor de cuentas.
 
-Si no lo quieres, toca "Rechazar" ("Recusar" en la página en portugués) en el aviso de cookies, o después "Cookies", en el pie de página del sitio. Desde entonces, en este navegador, el pixel no se carga, el sitio no envía nada más a Meta ni al servidor de cuentas, y las cookies de arriba se borran. Lo que salió antes del "Rechazar" queda con Meta, por el plazo que defina Meta.
+Si no lo quieres, toca "Rechazar" ("Recusar" en la página en portugués) en el aviso de cookies, o después "Cookies", en el pie de página del sitio. Desde entonces, en este navegador, el pixel no se carga, el sitio no envía nada más a Meta ni al servidor de cuentas, y las cookies de arriba se borran. Lo que salió antes del "Rechazar" queda con Meta, por el plazo que defina Meta. En las páginas en inglés y en español del sitio, el pixel solo se carga, y el sitio solo guarda lo de arriba, si tocas "Aceptar".
 
 El sitio también suma cuántos toques recibió cada anuncio en el botón de la App Store, sin cookies y sin guardar tu IP ni ningún dato que te identifique. El enlace a la App Store lleva una etiqueta de campaña, que Apple usa para mostrarnos números agregados, sin identificarte.
 
@@ -111,12 +111,12 @@ En Meta, los datos permanecen por el plazo que defina Meta. Borrar la app no bor
 
 En el servidor de Focal, cada dato se conserva por 13 meses después de su último uso (el último envío a Meta, o el registro, si no llega ningún cobro), y después se elimina automáticamente; el IDFA y la información completa del dispositivo, por un máximo de dos horas. Borrar la app no borra lo que el servidor ya recibió. Para pedir que lo eliminemos antes, escribe al correo que aparece al inicio con el número de pedido (Order ID) que figura en el recibo de Apple.
 
-En el servidor de cuentas, los datos de la cuenta se conservan mientras ella exista: hasta que elimines la cuenta en la app o nos pidas que la eliminemos. Los del toque en el checkout y del formulario se conservan como los de la compra: mientras exista la cuenta, o hasta que nos pidas que los eliminemos. La dirección IP y el navegador se eliminan automáticamente después de 30 días. Los avisos de pago recibidos de ApplyFy se conservan cifrados por 40 días, y una sesión de la app sin uso desaparece después de 90 días.
+En el servidor de cuentas, los datos de la cuenta se conservan mientras ella exista: hasta que elimines la cuenta en la app o nos pidas que la eliminemos. Los del toque en el checkout y del formulario de quien empezó la prueba gratis se conservan como los de la compra: mientras exista la cuenta, o hasta que nos pidas que los eliminemos. De quien no empezó la prueba, el formulario, el toque en el checkout y el registro del pedido abierto en el checkout se eliminan automáticamente después de 90 días. La excepción: si marcaste la casilla de novedades, tu registro se conserva hasta que salgas de la lista, por el enlace que va en cada correo de novedades o pidiéndolo al correo que aparece al inicio; después de eso, lo eliminamos en un máximo de 90 días. La dirección IP y el navegador se eliminan automáticamente después de 30 días. Los avisos de pago recibidos de ApplyFy se conservan cifrados por 40 días, y una sesión de la app sin uso desaparece después de 90 días.
 
 ## 10. Base legal (LGPD)
 
 - Rastreo con el IDFA: tu consentimiento (el "Permitir").
-- En el sitio web, el Meta Pixel, el identificador del visitante, el origen de la visita y los eventos enviados a Meta: nuestro interés legítimo en medir nuestros anuncios, con el "Rechazar" siempre a mano (sección 4).
+- En la página en portugués del sitio web, el Meta Pixel, el identificador del visitante, el origen de la visita y los eventos enviados a Meta: nuestro interés legítimo en medir nuestros anuncios, con el "Rechazar" siempre a mano (sección 4). En las páginas en inglés y en español: tu consentimiento (el "Aceptar").
 - Medición sin el IDFA, en la app y en el servidor: nuestro interés legítimo en medir nuestros anuncios, con el mínimo de datos.
 - Suscripciones, compra en el sitio web, cuenta de Focal y el formulario antes del checkout, para contactarte sobre tu acceso: la ejecución del contrato y de los pasos previos a él, a tu pedido.
 - Correos de novedades: tu consentimiento (la casilla marcada en el formulario del sitio o en la compra).
