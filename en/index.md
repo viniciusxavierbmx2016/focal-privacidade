@@ -48,7 +48,7 @@ The anonymous identifier and the IDFA are stored encrypted. The server does not 
 
 ## 4. The website focalpro.com.br
 
-The Meta Pixel loads on every visit to the website, in all three languages, to learn which ad the visit came from, whether you tapped the App Store button, and whether you sent the form before the checkout (section 5). For this, the site stores in your browser:
+On the Portuguese page of the website, the Meta Pixel loads on every visit, to learn which ad the visit came from, whether you tapped the App Store button, and whether you sent the form before the checkout (section 5). For this, the site stores in your browser:
 
 - its own visitor ID: a random code in the `focal_v` cookie, from focalpro.com.br, for up to 400 days. It links visits from the same browser, without saying who you are;
 - where the visit came from: the ad or campaign code and the utm tags in the link, and Meta's click identifier (fbclid);
@@ -56,7 +56,7 @@ The Meta Pixel loads on every visit to the website, in all three languages, to l
 
 With each visit, the pixel and the accounts server (section 5) send the event to Meta with the IP address, the browser, the page, the click identifiers (fbp, fbc, and fbclid), and the visitor ID only as a cryptographic hash. Of the visits, the server keeps only how many there were per day and per ad. The tap on the checkout does not go to Meta: it is only stored on the accounts server.
 
-If you don't want this, tap "Decline" ("Recusar" on the Portuguese page) on the cookie notice, or later tap "Cookies" in the site footer. From then on, in this browser, the pixel does not load, the site sends nothing more to Meta or to the accounts server, and the cookies above are deleted. What was sent before "Decline" stays with Meta, for the period Meta sets.
+If you don't want this, tap "Decline" ("Recusar" on the Portuguese page) on the cookie notice, or later tap "Cookies" in the site footer. From then on, in this browser, the pixel does not load, the site sends nothing more to Meta or to the accounts server, and the cookies above are deleted. What was sent before "Decline" stays with Meta, for the period Meta sets. On the English and Spanish pages of the website, the pixel loads, and the site stores what is listed above, only if you tap "Accept".
 
 The site also counts how many taps each ad got on the App Store button, without cookies and without storing your IP or any data that identifies you. The link to the App Store carries a campaign tag, which Apple uses to show us aggregated numbers, without identifying you.
 
@@ -111,12 +111,12 @@ At Meta, data stays for the period set by Meta. Deleting the app does not delete
 
 On the Focal server, each piece of data is kept for 13 months after its last use (the last send to Meta, or the registration, if no charge comes in), and then it is deleted automatically; the IDFA and the full device information, for at most two hours. Deleting the app does not delete what the server has already received. To ask us to delete it sooner, write to the email at the top with the order number (Order ID) shown on your Apple receipt.
 
-On the accounts server, the account data is kept as long as the account exists: until you delete the account in the app or ask us to delete it. The data from the checkout tap and the form is kept like the purchase data: as long as the account exists, or until you ask us to delete it. The IP address and the browser are deleted automatically after 30 days. Payment notices received from ApplyFy are kept encrypted for 40 days, and an unused app session expires after 90 days.
+On the accounts server, the account data is kept as long as the account exists: until you delete the account in the app or ask us to delete it. The data from the checkout tap and the form of those who started the free trial is kept like the purchase data: as long as the account exists, or until you ask us to delete it. For those who did not start the trial, the form, the checkout tap, and the record of the order opened at checkout are deleted automatically after 90 days. The exception: if you checked the news box, your registration stays until you leave the list, through the link in every news email or by asking at the email at the top; after that, we delete it within 90 days. The IP address and the browser are deleted automatically after 30 days. Payment notices received from ApplyFy are kept encrypted for 40 days, and an unused app session expires after 90 days.
 
 ## 10. Legal basis (LGPD)
 
 - Tracking with the IDFA: your consent (the "Allow").
-- On the website, the Meta Pixel, the visitor ID, where the visit came from, and the events sent to Meta: our legitimate interest in measuring our ads, with "Decline" always at hand (section 4).
+- On the Portuguese page of the website, the Meta Pixel, the visitor ID, where the visit came from, and the events sent to Meta: our legitimate interest in measuring our ads, with "Decline" always at hand (section 4). On the English and Spanish pages: your consent (the "Accept").
 - Measurement without the IDFA, in the app and on the server: our legitimate interest in measuring our ads, with the minimum of data.
 - Subscriptions, purchase on the website, the Focal account, and the form before the checkout, for filling in the checkout and contacting you about your access: the performance of the contract and of the steps before it, at your request.
 - News emails: your consent (the box checked in the website form or at purchase).
