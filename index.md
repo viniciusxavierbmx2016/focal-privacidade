@@ -43,7 +43,7 @@ O identificador anônimo e o IDFA ficam guardados cifrados. O servidor não rece
 
 ## 4. O site focalpro.com.br
 
-Na página em português do site, o Meta Pixel carrega em toda visita, para saber de qual anúncio veio a visita e se você tocou no botão da App Store ou no do checkout. Para isso, o site guarda no seu navegador:
+O Meta Pixel carrega em toda visita ao site, nas três línguas, para saber de qual anúncio veio a visita e se você tocou no botão da App Store ou no do checkout. Para isso, o site guarda no seu navegador:
 
 - um id próprio do visitante: um código aleatório no cookie `focal_v`, do focalpro.com.br, por até 400 dias. Ele liga as visitas do mesmo navegador, sem dizer quem você é;
 - a origem da visita: o código do anúncio ou da campanha e as etiquetas utm do link, e o identificador do clique da Meta (fbclid);
@@ -51,7 +51,7 @@ Na página em português do site, o Meta Pixel carrega em toda visita, para sabe
 
 A cada visita e a cada toque no checkout, o pixel e o servidor de contas (seção 5) mandam o evento à Meta com o endereço IP, o navegador, a página, os identificadores do clique (fbp, fbc e fbclid) e o id do visitante só como resumo criptográfico. Das visitas, o servidor guarda só quantas houve por dia e por anúncio.
 
-Se você não quiser, toque em "Recusar" no aviso de cookies, ou depois em "Cookies", no rodapé do site. Dali em diante, neste navegador, o pixel não carrega, o site não manda mais nada à Meta nem ao servidor de contas, e os cookies acima são apagados. O que saiu antes do "Recusar" fica com a Meta, pelo prazo dela. Nas páginas em inglês e em espanhol do site, o pixel só carrega se você tocar em "Aceitar".
+Se você não quiser, toque em "Recusar" no aviso de cookies, ou depois em "Cookies", no rodapé do site. Dali em diante, neste navegador, o pixel não carrega, o site não manda mais nada à Meta nem ao servidor de contas, e os cookies acima são apagados. O que saiu antes do "Recusar" fica com a Meta, pelo prazo dela.
 
 O site também soma quantos toques cada anúncio recebeu no botão da App Store, sem cookies e sem guardar seu IP ou qualquer dado que identifique você. O link para a App Store leva uma etiqueta da campanha, que a Apple usa para nos mostrar números somados, sem identificar você.
 
@@ -59,7 +59,7 @@ O site também soma quantos toques cada anúncio recebeu no botão da App Store,
 
 Você pode assinar o Focal Pro pelo site, com o pagamento feito pela ApplyFy, e entrar numa conta do Focal no app. A conta existe só para isso: liberar no app o Pro comprado fora da App Store. Quem assina pela App Store continua sem precisar de conta.
 
-Antes do checkout, o site pede num formulário o seu nome, e-mail, telefone (WhatsApp) e CPF. Eles servem para preencher o checkout da ApplyFy e para ligar o seu teste grátis ao anúncio que trouxe você. O servidor de contas guarda o nome, o e-mail e o telefone cifrados. Para achar a compra certa, guarda também um resumo criptográfico do e-mail, do telefone e do CPF, feito com uma chave secreta. O CPF só fica assim, nunca em texto. Do toque no checkout e do formulário, o servidor também guarda o plano escolhido, a página, a origem da visita, os identificadores do clique e o id do visitante, e ainda o endereço IP e o navegador, cifrados e só por 30 dias. No formulário há uma caixa, desmarcada, para receber novidades por e-mail: só mandamos novidades se você marcar.
+Na página em português do site, antes do checkout, um formulário pede o seu nome, e-mail, telefone (WhatsApp) e CPF. Eles servem para ligar o seu teste grátis ao anúncio que trouxe você e para falarmos com você sobre o acesso ao Pro. O servidor de contas guarda o nome, o e-mail e o telefone cifrados. Para achar a compra certa, guarda também um resumo criptográfico do e-mail, do telefone e do CPF, feito com uma chave secreta. O CPF só fica assim, nunca em texto. Do toque no checkout e do formulário, o servidor também guarda o plano escolhido, a página, a origem da visita, os identificadores do clique e o id do visitante, e ainda o endereço IP e o navegador, cifrados e só por 30 dias. No formulário há uma caixa, desmarcada, para receber novidades por e-mail: só mandamos novidades se você marcar.
 
 Quando você compra pelo site, a ApplyFy processa o pagamento (nós não vemos seu cartão) e avisa o servidor de contas do Focal (conta.focalpro.com.br), que guarda:
 
@@ -76,7 +76,7 @@ Você pode apagar a conta a qualquer momento no app, em Ajustes → Apagar conta
 
 ## 6. Para que usamos
 
-Para saber quais anúncios funcionam e melhorar os nossos anúncios, e para a compra pelo site: preencher o checkout com os dados do formulário, liberar o Pro no app, mandar o link de ativação e os códigos de entrada. E-mails de novidades, só se você marcou que aceita. Não vendemos seus dados e não mostramos anúncios dentro do Focal.
+Para saber quais anúncios funcionam e melhorar os nossos anúncios, e para a compra pelo site: falar com você sobre o acesso, liberar o Pro no app, mandar o link de ativação e os códigos de entrada. E-mails de novidades, só se você marcou que aceita. Não vendemos seus dados e não mostramos anúncios dentro do Focal.
 
 ## 7. Rastreamento: a escolha é sua
 
@@ -111,9 +111,9 @@ No servidor de contas, os dados da conta ficam enquanto ela existir: até você 
 ## 10. Base legal (LGPD)
 
 - Rastreamento com o IDFA: o seu consentimento (o "Permitir").
-- Na página em português do site, o Meta Pixel, o id do visitante, a origem da visita e os eventos mandados à Meta: o nosso legítimo interesse em medir os nossos anúncios, com o "Recusar" sempre à mão (seção 4). Nas páginas em inglês e em espanhol: o seu consentimento (o "Aceitar").
+- No site, o Meta Pixel, o id do visitante, a origem da visita e os eventos mandados à Meta: o nosso legítimo interesse em medir os nossos anúncios, com o "Recusar" sempre à mão (seção 4).
 - Medição sem o IDFA, no app e no servidor: o nosso legítimo interesse em medir os nossos anúncios, com o mínimo de dados.
-- Assinaturas, compra pelo site, conta do Focal e o formulário antes do checkout, para preencher o checkout: a execução do contrato e dos passos que vêm antes dele, a seu pedido.
+- Assinaturas, compra pelo site, conta do Focal e o formulário antes do checkout, para o contato sobre o acesso: a execução do contrato e dos passos que vêm antes dele, a seu pedido.
 - E-mails de novidades: o seu consentimento (a caixa marcada no formulário do site ou na compra).
 - A origem da compra pelo site, os identificadores do clique no anúncio, a ligação do formulário e do teste grátis ao anúncio, e os avisos do formulário e do teste grátis à Meta (com o e-mail, o telefone e o nome em resumo criptográfico, o IP e o navegador): o nosso legítimo interesse em medir os nossos anúncios.
 
