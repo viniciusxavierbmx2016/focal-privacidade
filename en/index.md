@@ -7,7 +7,7 @@ lang: en
 [Português](../) · [Español](../es/)
 
 
-Last updated: December 16, 2026
+Last updated: December 22, 2026
 
 This policy explains what data Focal uses, what for, and what you can do. The person responsible for Focal is Vinicius Ribeiro. Contact: viniciusxavierbmx2016@gmail.com.
 
@@ -75,7 +75,7 @@ When you buy on the website, ApplyFy processes the payment (we do not see your c
 
 When you send the form, when the 7-day free trial starts, and at the first payment of each subscription, the site and the accounts server notify Meta, to measure our ads. Renewals are not sent. Sent with it: your email, phone number, and name, only as cryptographic hashes, which Meta compares with its own to find out whether an ad brought you; the country; the IP address and the browser used on the site; the ad click identifiers (fbp, fbc, and fbclid), if you arrived through one; the visitor ID, also as a hash; the address of the page, with none of your data; the date; and, at the first payment, the amount and the currency. The site and Focal's servers never send Meta your CPF or any other payment details. "Decline" on the site (section 4) turns off the site's notices, the form's included. The free trial and first payment notices come from the accounts server, with the purchase data; to object to them, write to the email at the top.
 
-To sign in to the account through the app, you choose Apple, Google, or email with a code. From Apple or Google we receive an identifier for your account and your email (Apple may send an address that hides yours). The identifier is stored only as a cryptographic hash, which cannot be reversed, and the email is stored encrypted. To send the "Activate my Focal" link and the sign-in codes, we use the email service Resend. Only the person responsible for Focal accesses this data, through a panel with a login, and every access is logged.
+To sign in to the account through the app, you choose Apple, Google, or email with a code. From Apple or Google we receive an identifier for your account and your email (Apple may send an address that hides yours). The identifier is stored only as a cryptographic hash, which cannot be reversed, and the email is stored encrypted. To send the "Activate my Focal" link and the sign-in codes, we use the email service Resend. When you sign in to the account, we also store the model of your iPhone, to show the list of connected devices. It is deleted together with the account. Only the person responsible for Focal accesses this data, through a panel with a login, and every access is logged.
 
 You can delete your account at any time in the app, under Settings → Delete account. This deletes your name, email, phone number, sessions, and the link to Apple or Google; if you signed in with Apple, we also ask Apple to undo the link. Sales records (the sale number at ApplyFy, the plan, the amount, the coupon, and the dates) are kept, without your name, email, or phone number, for accounting. Deleting the account does not cancel the subscription: to cancel, use the link ApplyFy sends in the purchase email or write to the email at the top.
 

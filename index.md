@@ -2,7 +2,7 @@
 
 [English](en/) · [Español](es/)
 
-Última atualização: 16 de dezembro de 2026
+Última atualização: 22 de dezembro de 2026
 
 Esta política explica quais dados o Focal usa, para quê, e o que você pode fazer. O responsável pelo Focal é Vinicius Ribeiro. Contato: viniciusxavierbmx2016@gmail.com.
 
@@ -70,7 +70,7 @@ Quando você compra pelo site, a ApplyFy processa o pagamento (nós não vemos s
 
 Quando você envia o formulário, quando o teste grátis de 7 dias começa e no primeiro pagamento de cada assinatura, o site e o servidor de contas avisam a Meta, para medir os nossos anúncios. As renovações não vão. Vão junto: o seu e-mail, telefone e nome, só como resumos criptográficos, que a Meta compara com os dela para saber se um anúncio trouxe você; o país; o endereço IP e o navegador usados no site; os identificadores do clique no anúncio (fbp, fbc e fbclid), se você chegou por um; o id do visitante, também em resumo; o endereço da página, sem nenhum dado seu; a data; e, no primeiro pagamento, o valor e a moeda. O site e os servidores do Focal nunca mandam à Meta o seu CPF nem os outros dados do pagamento. O "Recusar" do site (seção 4) desliga os avisos do site, o do formulário inclusive. Os do teste grátis e do primeiro pagamento partem do servidor de contas, com os dados da compra; para se opor a eles, escreva para o e-mail do topo.
 
-Para entrar na conta pelo app, você escolhe Apple, Google ou e-mail com código. Da Apple ou do Google recebemos um identificador da sua conta e o seu e-mail (a Apple pode mandar um endereço que esconde o seu). O identificador fica guardado só como um resumo criptográfico, que não se desfaz, e o e-mail, cifrado. Para mandar o link "Ativar meu Focal" e os códigos de entrada, usamos o serviço de e-mail Resend. Só o responsável pelo Focal acessa esses dados, por um painel com login, e cada acesso fica registrado.
+Para entrar na conta pelo app, você escolhe Apple, Google ou e-mail com código. Da Apple ou do Google recebemos um identificador da sua conta e o seu e-mail (a Apple pode mandar um endereço que esconde o seu). O identificador fica guardado só como um resumo criptográfico, que não se desfaz, e o e-mail, cifrado. Para mandar o link "Ativar meu Focal" e os códigos de entrada, usamos o serviço de e-mail Resend. Quando você entra na conta, guardamos também o modelo do seu iPhone, para mostrar a lista de aparelhos conectados. Ele é apagado junto com a conta. Só o responsável pelo Focal acessa esses dados, por um painel com login, e cada acesso fica registrado.
 
 Você pode apagar a conta a qualquer momento no app, em Ajustes → Apagar conta. Isso apaga seu nome, e-mail, telefone, sessões e a ligação com a Apple ou o Google; se você entrou com a Apple, também pedimos à Apple que desfaça a ligação. Os registros das vendas (o número da venda na ApplyFy, o plano, o valor, o cupom e as datas) ficam, sem seu nome, e-mail ou telefone, para a contabilidade. Apagar a conta não cancela a assinatura: para cancelar, use o link que a ApplyFy manda no e-mail da compra ou escreva para o e-mail do topo.
 
