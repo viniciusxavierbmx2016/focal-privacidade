@@ -2,7 +2,7 @@
 
 [English](en/) · [Español](es/)
 
-Última atualização: 23 de dezembro de 2026
+Última atualização: 22 de dezembro de 2026
 
 Esta política explica quais dados o Focal usa, para quê, e o que você pode fazer. O responsável pelo Focal é Vinicius Ribeiro. Contato: viniciusxavierbmx2016@gmail.com.
 

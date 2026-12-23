@@ -7,7 +7,7 @@ lang: en
 [Português](../) · [Español](../es/)
 
 
-Last updated: December 23, 2026
+Last updated: December 22, 2026
 
 This policy explains what data Focal uses, what for, and what you can do. The person responsible for Focal is Vinicius Ribeiro. Contact: viniciusxavierbmx2016@gmail.com.
 
