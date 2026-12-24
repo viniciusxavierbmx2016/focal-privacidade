@@ -7,7 +7,7 @@ lang: en
 [Português](../) · [Español](../es/)
 
 
-Last updated: December 22, 2026
+Last updated: December 24, 2026
 
 This policy explains what data Focal uses, what for, and what you can do. The person responsible for Focal is Vinicius Ribeiro. Contact: viniciusxavierbmx2016@gmail.com.
 
@@ -62,7 +62,7 @@ The site also counts how many taps each ad got on the App Store button, without 
 
 ## 5. Purchase on the website and your Focal account
 
-You can subscribe to Focal Pro on the website, with payment handled by ApplyFy, and sign in to a Focal account in the app. The account exists only for this: to unlock in the app the Pro bought outside the App Store. If you subscribe through the App Store, you still don't need an account.
+You can subscribe to Focal Pro on the website, with payment handled by ApplyFy, or by Hotmart on the English and Spanish pages, and sign in to a Focal account in the app. The account exists only for this: to unlock in the app the Pro bought outside the App Store. If you subscribe through the App Store, you still don't need an account.
 
 On the Portuguese page of the website, before the checkout, a form asks for your name, email, phone number (WhatsApp), and CPF (the Brazilian taxpayer number). With them, the ApplyFy checkout arrives already filled in. They are also used to link your free trial to the ad that brought you and to contact you about your access to Pro. The accounts server stores the name, email, and phone number encrypted. To find the right purchase, it also stores a cryptographic hash of the email, the phone number, and the CPF, made with a secret key. The CPF is stored only this way, never as text. From the tap on the checkout and the form, the server also stores the chosen plan, the page, where the visit came from, the click identifiers, and the visitor ID, plus the IP address and the browser, encrypted and only for 30 days. The form has a box, unchecked, to receive news by email: we send news only if you check it.
 
@@ -73,11 +73,13 @@ When you buy on the website, ApplyFy processes the payment (we do not see your c
 - where the purchase came from: the campaign tags in the link (for example a partner's code) and, if you arrived through a Meta ad, the identifiers of that click, encrypted;
 - whether you agreed to receive news emails.
 
+On the English and Spanish pages, Hotmart processes the payment. We do not see your card there either. From what Hotmart tells us, the accounts server stores your name and email, encrypted; the plan, the amount, the currency, the country of the purchase, the dates, and the subscription status; and the ad code and the tap identifier carried in the checkout link. Your phone number and ID document are not stored.
+
 When you send the form, when the 7-day free trial starts, and at the first payment of each subscription, the site and the accounts server notify Meta, to measure our ads. Renewals are not sent. Sent with it: your email, phone number, and name, only as cryptographic hashes, which Meta compares with its own to find out whether an ad brought you; the country; the IP address and the browser used on the site; the ad click identifiers (fbp, fbc, and fbclid), if you arrived through one; the visitor ID, also as a hash; the address of the page, with none of your data; the date; and, at the first payment, the amount and the currency. The site and Focal's servers never send Meta your CPF or any other payment details. "Decline" on the site (section 4) turns off the site's notices, the form's included. The free trial and first payment notices come from the accounts server, with the purchase data; to object to them, write to the email at the top.
 
 To sign in to the account through the app, you choose Apple, Google, or email with a code. From Apple or Google we receive an identifier for your account and your email (Apple may send an address that hides yours). The identifier is stored only as a cryptographic hash, which cannot be reversed, and the email is stored encrypted. To send the "Activate my Focal" link and the sign-in codes, we use the email service Resend. When you sign in to the account, we also store the model of your iPhone, to show the list of connected devices. It is deleted together with the account. Only the person responsible for Focal accesses this data, through a panel with a login, and every access is logged.
 
-You can delete your account at any time in the app, under Settings → Delete account. This deletes your name, email, phone number, sessions, and the link to Apple or Google; if you signed in with Apple, we also ask Apple to undo the link. Sales records (the sale number at ApplyFy, the plan, the amount, the coupon, and the dates) are kept, without your name, email, or phone number, for accounting. Deleting the account does not cancel the subscription: to cancel, use the link ApplyFy sends in the purchase email or write to the email at the top.
+You can delete your account at any time in the app, under Settings → Delete account. This deletes your name, email, phone number, sessions, and the link to Apple or Google; if you signed in with Apple, we also ask Apple to undo the link. Sales records (the sale number at ApplyFy or Hotmart, the plan, the amount, the coupon, and the dates) are kept, without your name, email, or phone number, for accounting. Deleting the account does not cancel the subscription: to cancel, use the link ApplyFy sends in the purchase email, cancel in your Hotmart account if you bought through it, or write to the email at the top.
 
 ## 6. What we use it for
 
@@ -97,6 +99,7 @@ You can change this at any time in iPhone Settings → Privacy & Security → Tr
 - Meta Platforms, through the measurement kit, Focal's servers, and, on the website, the Meta Pixel (section 4). Meta's use of the data follows its own policy: https://www.facebook.com/privacy/policy
 - Apple: subscriptions are made through the App Store. Payment data stays with Apple, and we do not see your card.
 - ApplyFy, which processes payments made on the website and notifies us of each purchase. ApplyFy's use of the purchase data follows its own policy.
+- Hotmart, which processes payments made on the English and Spanish pages of the website and notifies us of each purchase. Hotmart's use of the purchase data follows its own policy.
 - Resend, which sends the account emails (the activation link and the sign-in codes).
 - Apple and Google, when you sign in to the account with them: they learn that you signed in to Focal.
 - Cloudflare, which hosts Focal's servers and stores their data on our behalf.

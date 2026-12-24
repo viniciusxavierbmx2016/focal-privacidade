@@ -2,7 +2,7 @@
 
 [English](en/) · [Español](es/)
 
-Última atualização: 22 de dezembro de 2026
+Última atualização: 24 de dezembro de 2026
 
 Esta política explica quais dados o Focal usa, para quê, e o que você pode fazer. O responsável pelo Focal é Vinicius Ribeiro. Contato: viniciusxavierbmx2016@gmail.com.
 
@@ -57,7 +57,7 @@ O site também soma quantos toques cada anúncio recebeu no botão da App Store,
 
 ## 5. Compra pelo site e conta do Focal
 
-Você pode assinar o Focal Pro pelo site, com o pagamento feito pela ApplyFy, e entrar numa conta do Focal no app. A conta existe só para isso: liberar no app o Pro comprado fora da App Store. Quem assina pela App Store continua sem precisar de conta.
+Você pode assinar o Focal Pro pelo site, com o pagamento feito pela ApplyFy, ou pela Hotmart nas páginas em inglês e em espanhol, e entrar numa conta do Focal no app. A conta existe só para isso: liberar no app o Pro comprado fora da App Store. Quem assina pela App Store continua sem precisar de conta.
 
 Na página em português do site, antes do checkout, um formulário pede o seu nome, e-mail, telefone (WhatsApp) e CPF. Com eles, o checkout da ApplyFy chega preenchido. Eles servem também para ligar o seu teste grátis ao anúncio que trouxe você e para falarmos com você sobre o acesso ao Pro. O servidor de contas guarda o nome, o e-mail e o telefone cifrados. Para achar a compra certa, guarda também um resumo criptográfico do e-mail, do telefone e do CPF, feito com uma chave secreta. O CPF só fica assim, nunca em texto. Do toque no checkout e do formulário, o servidor também guarda o plano escolhido, a página, a origem da visita, os identificadores do clique e o id do visitante, e ainda o endereço IP e o navegador, cifrados e só por 30 dias. No formulário há uma caixa, desmarcada, para receber novidades por e-mail: só mandamos novidades se você marcar.
 
@@ -68,11 +68,13 @@ Quando você compra pelo site, a ApplyFy processa o pagamento (nós não vemos s
 - de onde veio a compra: as etiquetas da campanha no link (por exemplo o código de um parceiro) e, se você chegou por um anúncio da Meta, os identificadores desse clique, cifrados;
 - se você aceitou receber e-mails de novidades.
 
+Nas páginas em inglês e em espanhol, quem processa o pagamento é a Hotmart. Nós também não vemos seu cartão. Do que ela nos avisa, o servidor de contas guarda o seu nome e e-mail, cifrados; o plano, o valor, a moeda, o país da compra, as datas e a situação da assinatura; e o código do anúncio e o identificador do toque que vão no link do checkout. O seu telefone e documento não são guardados.
+
 Quando você envia o formulário, quando o teste grátis de 7 dias começa e no primeiro pagamento de cada assinatura, o site e o servidor de contas avisam a Meta, para medir os nossos anúncios. As renovações não vão. Vão junto: o seu e-mail, telefone e nome, só como resumos criptográficos, que a Meta compara com os dela para saber se um anúncio trouxe você; o país; o endereço IP e o navegador usados no site; os identificadores do clique no anúncio (fbp, fbc e fbclid), se você chegou por um; o id do visitante, também em resumo; o endereço da página, sem nenhum dado seu; a data; e, no primeiro pagamento, o valor e a moeda. O site e os servidores do Focal nunca mandam à Meta o seu CPF nem os outros dados do pagamento. O "Recusar" do site (seção 4) desliga os avisos do site, o do formulário inclusive. Os do teste grátis e do primeiro pagamento partem do servidor de contas, com os dados da compra; para se opor a eles, escreva para o e-mail do topo.
 
 Para entrar na conta pelo app, você escolhe Apple, Google ou e-mail com código. Da Apple ou do Google recebemos um identificador da sua conta e o seu e-mail (a Apple pode mandar um endereço que esconde o seu). O identificador fica guardado só como um resumo criptográfico, que não se desfaz, e o e-mail, cifrado. Para mandar o link "Ativar meu Focal" e os códigos de entrada, usamos o serviço de e-mail Resend. Quando você entra na conta, guardamos também o modelo do seu iPhone, para mostrar a lista de aparelhos conectados. Ele é apagado junto com a conta. Só o responsável pelo Focal acessa esses dados, por um painel com login, e cada acesso fica registrado.
 
-Você pode apagar a conta a qualquer momento no app, em Ajustes → Apagar conta. Isso apaga seu nome, e-mail, telefone, sessões e a ligação com a Apple ou o Google; se você entrou com a Apple, também pedimos à Apple que desfaça a ligação. Os registros das vendas (o número da venda na ApplyFy, o plano, o valor, o cupom e as datas) ficam, sem seu nome, e-mail ou telefone, para a contabilidade. Apagar a conta não cancela a assinatura: para cancelar, use o link que a ApplyFy manda no e-mail da compra ou escreva para o e-mail do topo.
+Você pode apagar a conta a qualquer momento no app, em Ajustes → Apagar conta. Isso apaga seu nome, e-mail, telefone, sessões e a ligação com a Apple ou o Google; se você entrou com a Apple, também pedimos à Apple que desfaça a ligação. Os registros das vendas (o número da venda na ApplyFy ou na Hotmart, o plano, o valor, o cupom e as datas) ficam, sem seu nome, e-mail ou telefone, para a contabilidade. Apagar a conta não cancela a assinatura: para cancelar, use o link que a ApplyFy manda no e-mail da compra, cancele na sua conta da Hotmart se comprou por ela, ou escreva para o e-mail do topo.
 
 ## 6. Para que usamos
 
@@ -92,6 +94,7 @@ Você pode mudar isso a qualquer momento em Ajustes do iPhone → Privacidade e 
 - Meta Platforms, pelo kit de medição, pelos servidores do Focal e, no site, pelo Meta Pixel (seção 4). O uso que a Meta faz dos dados segue a política dela: https://www.facebook.com/privacy/policy
 - Apple: assinaturas são feitas pela App Store. Os dados de pagamento ficam com a Apple, e nós não vemos seu cartão.
 - ApplyFy, que processa os pagamentos feitos pelo site e nos avisa de cada compra. O uso que a ApplyFy faz dos dados da compra segue a política dela.
+- Hotmart, que processa os pagamentos feitos nas páginas em inglês e em espanhol do site e nos avisa de cada compra. O uso que a Hotmart faz dos dados da compra segue a política dela.
 - Resend, que envia os e-mails da conta (o link de ativação e os códigos de entrada).
 - Apple e Google, quando você entra na conta com eles: eles ficam sabendo que você entrou no Focal.
 - Cloudflare, que hospeda os servidores do Focal e guarda os dados deles em nosso nome.
